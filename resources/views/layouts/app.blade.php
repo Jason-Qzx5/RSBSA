@@ -669,8 +669,11 @@
                 <i class="fas fa-border-all"></i><span>Dashboard</span>
             </a>
             <div class="sidebar-group">
-                <a href="{{ route('rsbsa.upload') }}" class="{{ request()->routeIs('rsbsa.upload') ? 'active' : '' }}">
-                    <i class="fas fa-arrow-right-arrow-left"></i><span>Upload Data</span>
+                <a href="{{ route('rsbsa.commodity-statistics') }}" class="{{ request()->routeIs('rsbsa.commodity-statistics') ? 'active' : '' }}">
+                    <i class="fas fa-seedling"></i><span>RSBSA_BasicCommodityStatistics</span>
+                </a>
+                <a href="{{ route('rsbsa.livestock-statistics') }}" class="{{ request()->routeIs('rsbsa.livestock-statistics') ? 'active' : '' }}">
+                    <i class="fas fa-cow"></i><span>RSBSA_LiveStockStatistics</span>
                 </a>
                 <a href="{{ route('rsbsa.duplicates') }}" class="{{ request()->routeIs('rsbsa.duplicates') ? 'active' : '' }}">
                     <i class="fas fa-copy"></i><span>Duplicates</span>

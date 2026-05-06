@@ -25,7 +25,7 @@
     <section class="metrics-grid">
         <article class="metric-card metric-card-teal">
             <div>
-                <span class="metric-label">Page Views</span>
+                <span class="metric-label">Total Farmes</span>
                 <h2 id="totalRegistered">0</h2>
                 <span class="metric-pill metric-pill-positive"><i class="fas fa-arrow-trend-up"></i> Registry count</span>
             </div>
@@ -35,7 +35,7 @@
         </article>
         <article class="metric-card metric-card-glass">
             <div>
-                <span class="metric-label">Unique Visitors</span>
+                <span class="metric-label">Farm Workers</span>
                 <h2 id="totalFarmers">0</h2>
                 <span class="metric-pill metric-pill-positive"><i class="fas fa-arrow-trend-up"></i> Farmer records</span>
             </div>
@@ -45,17 +45,17 @@
         </article>
         <article class="metric-card metric-card-coral">
             <div>
-                <span class="metric-label">Bounce Rate</span>
+                <span class="metric-label">Fisher Folks</span>
                 <h2 id="totalFisherfolk">0</h2>
                 <span class="metric-pill metric-pill-warm"><i class="fas fa-wave-square"></i> Fisherfolk</span>
             </div>
             <div class="metric-icon-shell metric-icon-coral">
-                <i class="fas fa-fish"></i>
+                <i class="fas fa-fish"></i> 
             </div>
         </article>
         <article class="metric-card metric-card-emerald">
             <div>
-                <span class="metric-label">Avg. Session</span>
+                <span class="metric-label">4Ps records</span>
                 <h2 id="total4Ps">0</h2>
                 <span class="metric-pill metric-pill-positive"><i class="fas fa-heart"></i> 4Ps records</span>
             </div>

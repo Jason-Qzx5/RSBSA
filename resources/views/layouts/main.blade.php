@@ -81,6 +81,7 @@
             background-color: var(--sidebar-hover);
         }
     </style>
+    @yield('styles')
 </head>
 <body>
     <div class="container-fluid">
@@ -88,7 +89,7 @@
             <div class="col-md-2 sidebar">
                 <h4 class="text-white p-3">Admin Panel</h4>
                 <nav>
-                    <a href="{{ route('dashboard') }}" class="{{ request()->routeIs('dashboard') ? 'active' : '' }}">Dashboard</a>
+                    <a href="{{ route('admin.dashboard') }}" class="{{ request()->routeIs('admin.dashboard') ? 'active' : '' }}">Dashboard</a>
                     <a href="{{ route('upload.form') }}" class="{{ request()->routeIs('upload.*') ? 'active' : '' }}">Upload</a>
                     <a href="{{ route('files.index') }}" class="{{ request()->routeIs('files.*') ? 'active' : '' }}">Files</a>
                     <hr class="text-white">
@@ -125,5 +126,6 @@
             document.getElementById('theme-text').textContent = savedTheme === 'light' ? 'Dark Mode' : 'Light Mode';
         })();
     </script>
+    @yield('scripts')
 </body>
 </html>

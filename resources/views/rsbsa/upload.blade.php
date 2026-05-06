@@ -53,6 +53,28 @@
                         <textarea class="form-control" name="description" rows="3" placeholder="Add notes about this upload batch..."></textarea>
                     </div>
 
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label">Import Mode</label>
+                            <select class="form-select" name="import_mode" id="import_mode">
+                                <option value="replace">Replace current registry</option>
+                                <option value="merge">Merge and update existing records</option>
+                            </select>
+                            <small class="text-muted">Use merge mode when a new annual or category report should update existing beneficiaries instead of deleting old records.</small>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Report Type</label>
+                            <select class="form-select" name="report_profile" id="report_profile">
+                                <option value="full_registry">Full registry report</option>
+                                <option value="livelihood_update">Farmers, fisherfolk, farm workers, and agripreneurs</option>
+                                <option value="ip_update">Registered Indigenous Peoples beneficiaries</option>
+                                <option value="four_ps_update">Pantawid Pamilyang Pilipino Program beneficiaries</option>
+                                <option value="pwd_update">PWD beneficiary update</option>
+                            </select>
+                            <small class="text-muted">Report type controls which beneficiary fields are updated when merge mode is selected.</small>
+                        </div>
+                    </div>
+
                     <div class="mb-4">
                         <div class="form-check">
                             <input class="form-check-input" type="checkbox" id="import_data" name="import_data" value="1" checked>
@@ -104,6 +126,18 @@
                     <div>
                         <strong class="d-block text-dark mb-1">Required data headers</strong>
                         rsbsa_no, first_name, last_name, ext_name, farmer_address_bgy, farmer_address_mun, farmer_address_prv, birthday, gender, farmer, farmworker, fisherfolk, IP, PWD, 4Ps, AGRIYOUTH
+                    </div>
+                    <div>
+                        <strong class="d-block text-dark mb-1">Update workflow</strong>
+                        Choose <em>Merge and update existing records</em> for yearly or category-specific reports so matching beneficiaries are updated instead of removed.
+                    </div>
+                    <div>
+                        <strong class="d-block text-dark mb-1">Supported update reports</strong>
+                        Indigenous Peoples, 4Ps, PWD, and livelihood/crop update files can now be merged into the current registry.
+                    </div>
+                    <div>
+                        <strong class="d-block text-dark mb-1">Commodity row files</strong>
+                        CSV files with `cropname` and `crop_area` columns are also supported, and repeated crop rows for the same RSBSA number are combined into one beneficiary record.
                     </div>
                     <div>
                         <strong class="d-block text-dark mb-1">Upload status</strong>

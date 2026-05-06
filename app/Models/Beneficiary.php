@@ -24,6 +24,8 @@ class Beneficiary extends Model
         'is_pwd',
         'is_4ps',
         'is_agriyouth',
+        'commodity_metrics',
+        'livestock_metrics',
     ];
 
     protected $casts = [
@@ -35,6 +37,8 @@ class Beneficiary extends Model
         'is_pwd' => 'boolean',
         'is_4ps' => 'boolean',
         'is_agriyouth' => 'boolean',
+        'commodity_metrics' => 'array',
+        'livestock_metrics' => 'array',
     ];
 
     public function getNameAttribute()
